@@ -1,0 +1,35 @@
+Running in legacy mode
+Running makefile
+cd src && make
+make[1]: Entering directory '/home/student/tema-1-2025/src'
+gcc -Wall -Wextra -Werror -g -std=c11 -c -o main.o main.c
+gcc -Wall -Wextra -Werror -g -std=c11 -o ../transpiler main.o
+make[1]: Leaving directory '/home/student/tema-1-2025/src'
+
+
+==== transpiler ====
+Running transpiler test 0Running transpiler test 1Running transpiler test 2Running transpiler test 3Running transpiler test 4Running transpiler test 5Running transpiler test 6Running transpiler test 7Running transpiler test 8Running transpiler test 9Running transpiler test 10Running transpiler test 11Running transpiler test 12Running transpiler test 13		Time: 0.00093
+Test 13...........................FAILED: 0/5
+Running transpiler test 14		Time: 0.00065
+Test 14...........................FAILED: 0/5
+Running transpiler test 15		Time: 0.00073
+Test 15...........................FAILED: 0/5
+Running transpiler test 16		Time: 0.00073
+Test 16...........................FAILED: 0/5
+Running transpiler test 17		Time: 0.00062
+Test 17...........................FAILED: 0/5
+Running transpiler test 18		Time: 0.00060
+Test 18...........................FAILED: 0/5
+Running transpiler test 19		Time: 0.00059
+Test 19...........................FAILED: 0/5
+
+Running checkstyle
+No coding style errors found
+Running make clean
+cd src && make clean
+make[1]: Entering directory '/home/student/tema-1-2025/src'
+rm -f ../transpiler *.o
+make[1]: Leaving directory '/home/student/tema-1-2025/src'
+rm -rf transpiler
+Total: 0
+

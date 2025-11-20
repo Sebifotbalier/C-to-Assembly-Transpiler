@@ -1,0 +1,10 @@
+./src/main.c:4: CHECK:LONG_LINE: line length of 120 exceeds 80 columns
+./src/main.c:10: CHECK:BRACES: braces {} should be used on all arms of this statement
+./src/main.c:23: CHECK:BRACES: braces {} should be used on all arms of this statement
+./src/main.c:25: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:31: CHECK:BRACES: braces {} should be used on all arms of this statement
+./src/main.c:33: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:89: CHECK:LONG_LINE: line length of 125 exceeds 80 columns
+./src/main.c:121: WARNING:LONG_FUNCTION: 'conversie' function definition is 116 lines, perhaps refactor
+./src/main.c:135: CHECK:LONG_LINE: line length of 102 exceeds 80 columns
+./src/main.c:142: WARNING:MISSING_EOF_NEWLINE: adding a line without newline at end of file

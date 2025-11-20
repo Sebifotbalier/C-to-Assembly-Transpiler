@@ -1,4 +1,4 @@
-transpiler
+*.zip
 *.o
+*.a
 *.out
-*.valgrind
